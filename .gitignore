@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Данные, веса и артефакты генерации
+data/
+checkpoints/
+outputs/
+*.nrrd
+*.pth
+*.pt
+*.html
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
